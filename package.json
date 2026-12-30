@@ -1,0 +1,39 @@
+{
+  "name": "coding-break-eye-care-reminder",
+  "displayName": "Sip & Blink: Break Reminder",
+  "description": "Break reminder for coders: drink water and rest your eyes every 45 minutes. Live countdown, snooze and pause.",
+  "version": "0.0.3",
+  "publisher": "aashish-prajapati",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Other"],
+  "keywords": ["break reminder", "eye care", "water reminder", "hydration", "eye strain", "timer", "health"],
+  "main": "./extension.js",
+  "extensionKind": ["ui"],
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "eyeCare.toggle", "title": "Pause / Resume Timer", "category": "Sip & Blink" },
+      { "command": "eyeCare.reset", "title": "Restart Timer", "category": "Sip & Blink" },
+      { "command": "eyeCare.showNow", "title": "Show Reminder Now", "category": "Sip & Blink" }
+    ],
+    "configuration": {
+      "title": "Sip & Blink",
+      "properties": {
+        "eyeCare.intervalMinutes": {
+          "type": "number",
+          "default": 45,
+          "minimum": 1,
+          "maximum": 480,
+          "description": "Kitne minute baad reminder aaye. (Minutes between reminders.)"
+        },
+        "eyeCare.message": {
+          "type": "string",
+          "default": "Paani pee lo aur aankhon ko aaram do.",
+          "description": "Reminder mein dikhne wala message. (Reminder text.)"
+        }
+      }
+    }
+  }
+}
