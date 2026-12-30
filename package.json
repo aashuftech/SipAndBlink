@@ -2,7 +2,7 @@
   "name": "coding-break-eye-care-reminder",
   "displayName": "Sip & Blink: Break Reminder",
   "description": "Break reminder for coders: drink water and rest your eyes every 45 minutes. Live countdown, snooze and pause.",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "publisher": "aashish-prajapati",
   "license": "MIT",
   "icon": "icon.png",

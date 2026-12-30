@@ -8,6 +8,7 @@ The default message is in Hinglish: **"Paani pee lo aur aankhon ko aaram do."** 
 
 - Reminder notification every 45 minutes
 - Live countdown in the status bar; click it to pause or resume
+- Missed the notification? The status bar shows **Break time!** until you respond; click it to see the reminder again
 - **Break le liya** (break taken) restarts the timer, **5 min baad** snoozes it for 5 minutes
 - The timer restarts after your computer wakes from sleep
 - No account and no data collection
